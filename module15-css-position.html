@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positiona</title>
+</head>
+<body>
+
+
+<style>
+  
+  body {
+   margin: 50px;
+   height: 2000px;
+  }
+
+  .container {
+    position: relative;
+    border: 2px dashed #814343;
+    padding: 50px;
+    height: 300px;
+    margin-bottom: 50px;
+  }
+
+  .box {
+    width: 120px;
+    height: 120px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+    color: #fff;
+  }
+
+    .static {
+        background: #3498db;
+    }
+
+    .relative {
+        background: #1fec3e;
+        position: relative;
+        top: 100px;
+        left: 200px;
+    }
+
+    .absolute {
+        background: #e74c3c;
+        position: absolute;
+        top: 100px;
+        left: 200px;
+    }
+
+    .fixed {
+        background: #f1c40f;
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+    }
+
+    .sticky {
+        background: #b65959;
+        position: sticky;
+        top: 0;
+    }
+
+
+
+
+    
+
+</style>
+
+    
+    <h1>Pozicionimet  CSS (Shembuj)</h1>
+
+
+
+
+    <div clss="container">
+
+        <div class="box static">CSS Statike</div>
+        <div class="box relative">CSS Relative</div>
+        <div class="box absolute">CSS Absolute</div>
+        <div class="box fixed">CSS Fixed</div>
+        <div class="box sticky">CSS Sticky</div>
+
+
+    </div>
+
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Soluta distinctio 
+        perferendis exercitationem cupiditate modi assumenda magnam voluptatum excepturi
+        ullam beatae eos sequi tempore ut, id unde hic accusamus corporis voluptatibus.
+    </p>
+     
+</body>
+</html>
